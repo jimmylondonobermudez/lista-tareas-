@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de tareas con progreso</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="contenedor">
+        <h1>Lista de tareas</h1>
+        <section class="resumen">
+            <p>Total: <span id="total">0</span></p>
+            <p>Completadas: <span id="completadas">0</span></p>
+            <p>Pendientes: <span id="pendientes">0</span></p>
+        </section>
+        <div class="progreso">
+            <div id="barraProgreso"></div>
+        </div>
+        <p id="porcentaje">0 % completado</p>
+        <form id="formulario">
+            <input
+                type="text"
+                id="entradaTarea"
+                placeholder="Escribe una tarea..."
+            >
+            <button type="submit">Agregar</button>
+        </form>
+        <p id="mensajeError" class="error"></p>
+        <ul id="listaTareas">
+            <li id="mensajeVacio">
+                No hay tareas registradas
+            </li>
+        </ul>
+    </main>
+</body>
+</html>
